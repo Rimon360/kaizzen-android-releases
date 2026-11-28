@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "packageName": "lat.appcbl.kaizzen",
-  "versionCode": 18,
-  "versionName": "0.1.17",
-  "tag": "v0.1.17",
+  "versionCode": 19,
+  "versionName": "0.1.18",
+  "tag": "v0.1.18",
   "minSupportedVersionCode": 0,
   "rolloutPercent": 100,
-  "notesEs": "Las categor\u00edas cargan mucho m\u00e1s r\u00e1pido: al cambiar de categor\u00eda se cancela lo anterior. Si algo no carga, aparece el bot\u00f3n Reintentar.",
+  "notesEs": "Verificaci\u00f3n de seguridad al iniciar sesi\u00f3n, registrarte, recuperar la contrase\u00f1a y con los c\u00f3digos de verificaci\u00f3n.",
   "artifacts": {
     "arm64-v8a": {
-      "file": "kaizzen-0.1.17-arm64-v8a.apk",
-      "size": 210628484,
-      "sha256": "1cf773ac3fabd4e27d36092b178805e38a44684251a377dc01d0494d34f8284e",
+      "file": "kaizzen-0.1.18-arm64-v8a.apk",
+      "size": 210704387,
+      "sha256": "70558269ba517b300c23b3d6d3e5ab2373884e2c66ab9d8ed8893e6a05c8f5aa",
       "minSdk": 26
     },
     "armeabi-v7a": {
-      "file": "kaizzen-0.1.17-armeabi-v7a.apk",
-      "size": 172238670,
-      "sha256": "1a35024e4b5d2383e849322398366f250c8c79fee787a1f30d1bbdaa9b243d6a",
+      "file": "kaizzen-0.1.18-armeabi-v7a.apk",
+      "size": 172314573,
+      "sha256": "ab0c48823118317f7c246705250c001605a6b04316ac6de500794bb566dc9ffb",
       "minSdk": 26
     }
   }
