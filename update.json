@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "packageName": "lat.appcbl.kaizzen",
-  "versionCode": 19,
-  "versionName": "0.1.18",
-  "tag": "v0.1.18",
+  "versionCode": 21,
+  "versionName": "0.1.20",
+  "tag": "v0.1.20",
   "minSupportedVersionCode": 0,
   "rolloutPercent": 100,
-  "notesEs": "Verificaci\u00f3n de seguridad al iniciar sesi\u00f3n, registrarte, recuperar la contrase\u00f1a y con los c\u00f3digos de verificaci\u00f3n.",
+  "notesEs": "La verificaci\u00f3n de seguridad aparece en la app y se pide una sola vez al iniciar sesi\u00f3n (ya no en el c\u00f3digo de verificaci\u00f3n).",
   "artifacts": {
     "arm64-v8a": {
-      "file": "kaizzen-0.1.18-arm64-v8a.apk",
-      "size": 210704387,
-      "sha256": "70558269ba517b300c23b3d6d3e5ab2373884e2c66ab9d8ed8893e6a05c8f5aa",
+      "file": "kaizzen-0.1.20-arm64-v8a.apk",
+      "size": 210648463,
+      "sha256": "a9b3cfddfd8e07b852423dfbe7e81de07aa3716b85f5dacaa9a4d27957a7e528",
       "minSdk": 26
     },
     "armeabi-v7a": {
-      "file": "kaizzen-0.1.18-armeabi-v7a.apk",
-      "size": 172314573,
-      "sha256": "ab0c48823118317f7c246705250c001605a6b04316ac6de500794bb566dc9ffb",
+      "file": "kaizzen-0.1.20-armeabi-v7a.apk",
+      "size": 172258649,
+      "sha256": "754f8ad6b9b86735667ca8af2f49c8f37f00162c18fe72e966a5c11bab6b827d",
       "minSdk": 26
     }
   }
